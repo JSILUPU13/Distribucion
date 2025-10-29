@@ -1,0 +1,645 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AddOnRegData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" SlientInstallation="No" SlientUpgrade="No" Partnernmsp="Vistony_TI" SchemaVersion="3.0" Type="" MultipleVersion="false" OnDemand="" OnPremise="" ExtName="UltimaMillaCL" ExtVersion="1.0.1" Contdata="waragon@nogasa.com.pe" Partner="TIVistony" DBType="Both" ClientType="A">
+  <Validity>
+    <SBOCompatibility>
+      <Version From="" To="" />
+    </SBOCompatibility>
+  </Validity>
+  <Configuration>
+    <Repository>
+      <Properties />
+    </Repository>
+    <Deployment>
+      <Properties />
+    </Deployment>
+    <Assignment>
+      <Properties />
+    </Assignment>
+  </Configuration>
+  <Addons>
+    <Addon Name="" Group="" ForceFlag="" Visible="" AutoAssign="" SelfUpgrd="">
+      <x86 AddonExe="D:\js\Distribucion-addon\Vistony.Distribucion.Win\bin\Debug\UltimaMilla.exe" AddonSig="">
+        <Installation>
+          <Files>
+            <File FileName="Forxap.Framework.dll">
+              <Actions />
+            </File>
+            <File FileName="Forxap.Framework.ServiceLayer.dll">
+              <Actions />
+            </File>
+            <File FileName="Forxap.Framework.Utils.dll">
+              <Actions />
+            </File>
+            <File FileName="GMap.NET.Core.dll">
+              <Actions />
+            </File>
+            <File FileName="GMap.NET.WindowsForms.dll">
+              <Actions />
+            </File>
+            <File FileName="ICSharpCode.SharpZipLib.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Data.Tools.Components.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll">
+              <Actions />
+            </File>
+            <File FileName="Newtonsoft.Json.dll">
+              <Actions />
+            </File>
+            <File FileName="OsmSharp.dll">
+              <Actions />
+            </File>
+            <File FileName="protobuf-net.dll">
+              <Actions />
+            </File>
+            <File FileName="protobuf-net.xml">
+              <Actions />
+            </File>
+            <File FileName="RestSharp.dll">
+              <Actions />
+            </File>
+            <File FileName="RestSharp.xml">
+              <Actions />
+            </File>
+            <File FileName="SAPBusinessOneSDK.dll">
+              <Actions />
+            </File>
+            <File FileName="SpreadsheetLight.dll">
+              <Actions />
+            </File>
+            <File FileName="SpreadsheetLight.xml">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.b1s">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.exe">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.exe.config">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.exe.config.bak">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.pdb">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.vshost.exe">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.vshost.exe.config">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.vshost.exe.manifest">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.xml">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BLL.dll">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BLL.dll.config">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BLL.pdb">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BO.dll">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BO.pdb">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.DAL.dll">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.DAL.dll.config">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.DAL.pdb">
+              <Actions />
+            </File>
+            <File FileName="es\Microsoft.VisualStudio.QualityTools.UnitTestFramework.resources.dll">
+              <Actions />
+            </File>
+            <File FileName="Files\UserFields.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenus.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusChile.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusEnglisUnitedStates.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusFrench.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusPeru.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserObjects.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserPermissions.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserScripts.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserTables.xml">
+              <Actions />
+            </File>
+            <File FileName="Images\AddonIcon.png">
+              <Actions />
+            </File>
+            <File FileName="Images\distribucion.png">
+              <Actions />
+            </File>
+            <File FileName="Images\SCM.png">
+              <Actions />
+            </File>
+            <File FileName="Images\Wizard.JPG">
+              <Actions />
+            </File>
+          </Files>
+        </Installation>
+        <Uninstallation>
+          <Files>
+            <File FileName="Forxap.Framework.dll">
+              <Actions />
+            </File>
+            <File FileName="Forxap.Framework.ServiceLayer.dll">
+              <Actions />
+            </File>
+            <File FileName="Forxap.Framework.Utils.dll">
+              <Actions />
+            </File>
+            <File FileName="GMap.NET.Core.dll">
+              <Actions />
+            </File>
+            <File FileName="GMap.NET.WindowsForms.dll">
+              <Actions />
+            </File>
+            <File FileName="ICSharpCode.SharpZipLib.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Data.Tools.Components.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll">
+              <Actions />
+            </File>
+            <File FileName="Newtonsoft.Json.dll">
+              <Actions />
+            </File>
+            <File FileName="OsmSharp.dll">
+              <Actions />
+            </File>
+            <File FileName="protobuf-net.dll">
+              <Actions />
+            </File>
+            <File FileName="protobuf-net.xml">
+              <Actions />
+            </File>
+            <File FileName="RestSharp.dll">
+              <Actions />
+            </File>
+            <File FileName="RestSharp.xml">
+              <Actions />
+            </File>
+            <File FileName="SAPBusinessOneSDK.dll">
+              <Actions />
+            </File>
+            <File FileName="SpreadsheetLight.dll">
+              <Actions />
+            </File>
+            <File FileName="SpreadsheetLight.xml">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.b1s">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.exe">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.exe.config">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.exe.config.bak">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.pdb">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.vshost.exe">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.vshost.exe.config">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.vshost.exe.manifest">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.xml">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BLL.dll">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BLL.dll.config">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BLL.pdb">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BO.dll">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BO.pdb">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.DAL.dll">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.DAL.dll.config">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.DAL.pdb">
+              <Actions />
+            </File>
+            <File FileName="es\Microsoft.VisualStudio.QualityTools.UnitTestFramework.resources.dll">
+              <Actions />
+            </File>
+            <File FileName="Files\UserFields.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenus.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusChile.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusEnglisUnitedStates.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusFrench.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusPeru.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserObjects.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserPermissions.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserScripts.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserTables.xml">
+              <Actions />
+            </File>
+            <File FileName="Images\AddonIcon.png">
+              <Actions />
+            </File>
+            <File FileName="Images\distribucion.png">
+              <Actions />
+            </File>
+            <File FileName="Images\SCM.png">
+              <Actions />
+            </File>
+            <File FileName="Images\Wizard.JPG">
+              <Actions />
+            </File>
+          </Files>
+        </Uninstallation>
+      </x86>
+      <x64 AddonExe="D:\js\Distribucion-addon\Vistony.Distribucion.Win\bin\Debug\UltimaMilla.exe" AddonSig="">
+        <Installation>
+          <Files>
+            <File FileName="Forxap.Framework.dll">
+              <Actions />
+            </File>
+            <File FileName="Forxap.Framework.ServiceLayer.dll">
+              <Actions />
+            </File>
+            <File FileName="Forxap.Framework.Utils.dll">
+              <Actions />
+            </File>
+            <File FileName="GMap.NET.Core.dll">
+              <Actions />
+            </File>
+            <File FileName="GMap.NET.WindowsForms.dll">
+              <Actions />
+            </File>
+            <File FileName="ICSharpCode.SharpZipLib.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Data.Tools.Components.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll">
+              <Actions />
+            </File>
+            <File FileName="Newtonsoft.Json.dll">
+              <Actions />
+            </File>
+            <File FileName="OsmSharp.dll">
+              <Actions />
+            </File>
+            <File FileName="protobuf-net.dll">
+              <Actions />
+            </File>
+            <File FileName="protobuf-net.xml">
+              <Actions />
+            </File>
+            <File FileName="RestSharp.dll">
+              <Actions />
+            </File>
+            <File FileName="RestSharp.xml">
+              <Actions />
+            </File>
+            <File FileName="SAPBusinessOneSDK.dll">
+              <Actions />
+            </File>
+            <File FileName="SpreadsheetLight.dll">
+              <Actions />
+            </File>
+            <File FileName="SpreadsheetLight.xml">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.b1s">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.exe">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.exe.config">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.exe.config.bak">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.pdb">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.vshost.exe">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.vshost.exe.config">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.vshost.exe.manifest">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.xml">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BLL.dll">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BLL.dll.config">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BLL.pdb">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BO.dll">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BO.pdb">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.DAL.dll">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.DAL.dll.config">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.DAL.pdb">
+              <Actions />
+            </File>
+            <File FileName="es\Microsoft.VisualStudio.QualityTools.UnitTestFramework.resources.dll">
+              <Actions />
+            </File>
+            <File FileName="Files\UserFields.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenus.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusChile.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusEnglisUnitedStates.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusFrench.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusPeru.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserObjects.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserPermissions.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserScripts.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserTables.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\EC\UserProcedureEC.xml">
+              <Actions />
+            </File>
+            <File FileName="Images\AddonIcon.png">
+              <Actions />
+            </File>
+            <File FileName="Images\distribucion.png">
+              <Actions />
+            </File>
+            <File FileName="Images\SCM.png">
+              <Actions />
+            </File>
+            <File FileName="Images\Wizard.JPG">
+              <Actions />
+            </File>
+          </Files>
+        </Installation>
+        <Uninstallation>
+          <Files>
+            <File FileName="Forxap.Framework.dll">
+              <Actions />
+            </File>
+            <File FileName="Forxap.Framework.ServiceLayer.dll">
+              <Actions />
+            </File>
+            <File FileName="Forxap.Framework.Utils.dll">
+              <Actions />
+            </File>
+            <File FileName="GMap.NET.Core.dll">
+              <Actions />
+            </File>
+            <File FileName="GMap.NET.WindowsForms.dll">
+              <Actions />
+            </File>
+            <File FileName="ICSharpCode.SharpZipLib.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Data.Tools.Components.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.VisualStudio.QualityTools.UnitTestFramework.dll">
+              <Actions />
+            </File>
+            <File FileName="Newtonsoft.Json.dll">
+              <Actions />
+            </File>
+            <File FileName="OsmSharp.dll">
+              <Actions />
+            </File>
+            <File FileName="protobuf-net.dll">
+              <Actions />
+            </File>
+            <File FileName="protobuf-net.xml">
+              <Actions />
+            </File>
+            <File FileName="RestSharp.dll">
+              <Actions />
+            </File>
+            <File FileName="RestSharp.xml">
+              <Actions />
+            </File>
+            <File FileName="SAPBusinessOneSDK.dll">
+              <Actions />
+            </File>
+            <File FileName="SpreadsheetLight.dll">
+              <Actions />
+            </File>
+            <File FileName="SpreadsheetLight.xml">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.b1s">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.exe">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.exe.config">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.exe.config.bak">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.pdb">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.vshost.exe">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.vshost.exe.config">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.vshost.exe.manifest">
+              <Actions />
+            </File>
+            <File FileName="UltimaMilla.xml">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BLL.dll">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BLL.dll.config">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BLL.pdb">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BO.dll">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.BO.pdb">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.DAL.dll">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.DAL.dll.config">
+              <Actions />
+            </File>
+            <File FileName="Vistony.Distribucion.DAL.pdb">
+              <Actions />
+            </File>
+            <File FileName="es\Microsoft.VisualStudio.QualityTools.UnitTestFramework.resources.dll">
+              <Actions />
+            </File>
+            <File FileName="Files\UserFields.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenus.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusChile.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusEnglisUnitedStates.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusFrench.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserMenusPeru.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserObjects.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserPermissions.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserScripts.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\UserTables.xml">
+              <Actions />
+            </File>
+            <File FileName="Files\EC\UserProcedureEC.xml">
+              <Actions />
+            </File>
+            <File FileName="Images\AddonIcon.png">
+              <Actions />
+            </File>
+            <File FileName="Images\distribucion.png">
+              <Actions />
+            </File>
+            <File FileName="Images\SCM.png">
+              <Actions />
+            </File>
+            <File FileName="Images\Wizard.JPG">
+              <Actions />
+            </File>
+          </Files>
+        </Uninstallation>
+      </x64>
+    </Addon>
+  </Addons>
+  <XApps>
+    <XApp Name="" Path="" FileName="" />
+  </XApps>
+  <UDQs>
+    <UDQ udqname="">
+      <Hana FileName="" />
+    </UDQ>
+  </UDQs>
+</AddOnRegData>

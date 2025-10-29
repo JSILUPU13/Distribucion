@@ -1,0 +1,115 @@
+D:\Desarrollo\AddDistribucion - Copy\Vistony.Banco.BO\bin\Debug\Vistony.Banco.BO.dll
+D:\Desarrollo\AddDistribucion - Copy\Vistony.Banco.BO\bin\Debug\Vistony.Banco.BO.pdb
+D:\Desarrollo\AddDistribucion - Copy\Vistony.Banco.BO\bin\Debug\SAPBusinessOneSDK.dll
+D:\Desarrollo\AddDistribucion - Copy\Vistony.Banco.BO\obj\Debug\Vistony.Banco.BO.dll
+D:\Desarrollo\AddDistribucion - Copy\Vistony.Banco.BO\obj\Debug\Vistony.Banco.BO.pdb
+D:\Desarrollo\AddDistribucion - Copy\Vistony.Banco.BO\obj\Debug\Vistony.Distribucion.BO.csprojResolveAssemblyReference.cache
+D:\Desarrollo\AddDistribucion\Vistony.Banco.BO\bin\Debug\Vistony.Distribucion.BO.dll
+D:\Desarrollo\AddDistribucion\Vistony.Banco.BO\bin\Debug\Vistony.Distribucion.BO.pdb
+D:\Desarrollo\AddDistribucion\Vistony.Banco.BO\bin\Debug\SAPBusinessOneSDK.dll
+D:\Desarrollo\AddDistribucion\Vistony.Banco.BO\obj\Debug\Vistony.Distribucion.BO.csprojResolveAssemblyReference.cache
+D:\Desarrollo\AddDistribucion\Vistony.Banco.BO\obj\Debug\Vistony.Distribucion.BO.dll
+D:\Desarrollo\AddDistribucion\Vistony.Banco.BO\obj\Debug\Vistony.Distribucion.BO.pdb
+D:\Desarrollo\AddDistribucion\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.dll
+D:\Desarrollo\AddDistribucion\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.pdb
+D:\Desarrollo\AddDistribucion\Vistony.Distribucion.BO\bin\Debug\Newtonsoft.Json.dll
+D:\Desarrollo\AddDistribucion\Vistony.Distribucion.BO\bin\Debug\SAPBusinessOneSDK.dll
+D:\Desarrollo\AddDistribucion\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.dll
+D:\Desarrollo\AddDistribucion\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.pdb
+D:\Desarrollo\AddDistribucion\Vistony.Distribucion.BO\bin\Debug\Forxap.Framework.dll
+D:\Desarrollo\AddDistribucion\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csprojResolveAssemblyReference.cache
+E:\Desarrollo\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.dll
+E:\Desarrollo\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.pdb
+E:\Desarrollo\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Newtonsoft.Json.dll
+E:\Desarrollo\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\SAPBusinessOneSDK.dll
+E:\Desarrollo\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csprojResolveAssemblyReference.cache
+E:\Desarrollo\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.dll
+E:\Desarrollo\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.pdb
+E:\Desarrollo\AddOns\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.dll
+E:\Desarrollo\AddOns\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.pdb
+E:\Desarrollo\AddOns\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Newtonsoft.Json.dll
+E:\Desarrollo\AddOns\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\SAPBusinessOneSDK.dll
+E:\Desarrollo\AddOns\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.dll
+E:\Desarrollo\AddOns\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.pdb
+E:\Desarrollo\AddOns\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csprojResolveAssemblyReference.cache
+C:\Users\TEMP.VISTONY.002\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.dll
+C:\Users\TEMP.VISTONY.002\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.pdb
+C:\Users\TEMP.VISTONY.002\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Newtonsoft.Json.dll
+C:\Users\TEMP.VISTONY.002\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\SAPBusinessOneSDK.dll
+C:\Users\TEMP.VISTONY.002\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.AssemblyReference.cache
+C:\Users\TEMP.VISTONY.002\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CoreCompileInputs.cache
+C:\Users\TEMP.VISTONY.002\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CopyComplete
+C:\Users\TEMP.VISTONY.002\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.dll
+C:\Users\TEMP.VISTONY.002\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.pdb
+C:\Users\TEMP.VISTONY.003\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.dll
+C:\Users\TEMP.VISTONY.003\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.pdb
+C:\Users\TEMP.VISTONY.003\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\SAPBusinessOneSDK.dll
+C:\Users\TEMP.VISTONY.003\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CoreCompileInputs.cache
+C:\Users\TEMP.VISTONY.003\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CopyComplete
+C:\Users\TEMP.VISTONY.003\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.dll
+C:\Users\TEMP.VISTONY.003\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.pdb
+C:\Users\TEMP.VISTONY.003\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Newtonsoft.Json.dll
+C:\Users\TEMP.VISTONY.003\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.AssemblyReference.cache
+C:\Users\TEMP.VISTONY.006\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.dll
+C:\Users\TEMP.VISTONY.006\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.pdb
+C:\Users\TEMP.VISTONY.006\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Newtonsoft.Json.dll
+C:\Users\TEMP.VISTONY.006\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\SAPBusinessOneSDK.dll
+C:\Users\TEMP.VISTONY.006\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.AssemblyReference.cache
+C:\Users\TEMP.VISTONY.006\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CoreCompileInputs.cache
+C:\Users\TEMP.VISTONY.006\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CopyComplete
+C:\Users\TEMP.VISTONY.006\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.dll
+C:\Users\TEMP.VISTONY.006\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.pdb
+C:\Users\TEMP.VISTONY.012\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.dll
+C:\Users\TEMP.VISTONY.012\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.pdb
+C:\Users\TEMP.VISTONY.012\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Newtonsoft.Json.dll
+C:\Users\TEMP.VISTONY.012\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\SAPBusinessOneSDK.dll
+C:\Users\TEMP.VISTONY.012\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CoreCompileInputs.cache
+C:\Users\TEMP.VISTONY.012\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CopyComplete
+C:\Users\TEMP.VISTONY.012\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.dll
+C:\Users\TEMP.VISTONY.012\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.pdb
+C:\Users\TEMP.VISTONY.013\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.dll
+C:\Users\TEMP.VISTONY.013\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.pdb
+C:\Users\TEMP.VISTONY.013\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\Newtonsoft.Json.dll
+C:\Users\TEMP.VISTONY.013\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\bin\Debug\SAPBusinessOneSDK.dll
+C:\Users\TEMP.VISTONY.013\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.AssemblyReference.cache
+C:\Users\TEMP.VISTONY.013\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CoreCompileInputs.cache
+C:\Users\TEMP.VISTONY.013\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CopyComplete
+C:\Users\TEMP.VISTONY.013\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.dll
+C:\Users\TEMP.VISTONY.013\Desktop\Ultima Milla Peru\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.pdb
+E:\Desarrollo\AddOns\1. FUENTES USADAS\FUENTES\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.dll
+E:\Desarrollo\AddOns\1. FUENTES USADAS\FUENTES\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.pdb
+E:\Desarrollo\AddOns\1. FUENTES USADAS\FUENTES\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\Newtonsoft.Json.dll
+E:\Desarrollo\AddOns\1. FUENTES USADAS\FUENTES\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\SAPBusinessOneSDK.dll
+E:\Desarrollo\AddOns\1. FUENTES USADAS\FUENTES\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.dll
+E:\Desarrollo\AddOns\1. FUENTES USADAS\FUENTES\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.pdb
+E:\Desarrollo\AddOns\1. FUENTES USADAS\FUENTES\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.AssemblyReference.cache
+E:\Desarrollo\AddOns\1. FUENTES USADAS\FUENTES\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CoreCompileInputs.cache
+E:\Desarrollo\AddOns\1. FUENTES USADAS\FUENTES\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony..02E91747.Up2Date
+C:\Users\waragon\Desktop\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.dll
+C:\Users\waragon\Desktop\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.pdb
+C:\Users\waragon\Desktop\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\Newtonsoft.Json.dll
+C:\Users\waragon\Desktop\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\SAPBusinessOneSDK.dll
+C:\Users\waragon\Desktop\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csprojAssemblyReference.cache
+C:\Users\waragon\Desktop\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CoreCompileInputs.cache
+C:\Users\waragon\Desktop\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CopyComplete
+C:\Users\waragon\Desktop\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.dll
+C:\Users\waragon\Desktop\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.pdb
+C:\Users\waragon\Desktop\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\Forxap.Framework.dll
+D:\DESARROLLO\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.dll
+D:\DESARROLLO\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.pdb
+D:\DESARROLLO\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\Forxap.Framework.dll
+D:\DESARROLLO\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\Newtonsoft.Json.dll
+D:\DESARROLLO\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\SAPBusinessOneSDK.dll
+D:\DESARROLLO\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CoreCompileInputs.cache
+D:\DESARROLLO\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CopyComplete
+D:\DESARROLLO\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.dll
+D:\DESARROLLO\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.pdb
+D:\js\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.dll
+D:\js\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\Vistony.Distribucion.BO.pdb
+D:\js\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\Newtonsoft.Json.dll
+D:\js\Distribucion-addon\Vistony.Distribucion.BO\bin\Debug\SAPBusinessOneSDK.dll
+D:\js\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csprojAssemblyReference.cache
+D:\js\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CoreCompileInputs.cache
+D:\js\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.csproj.CopyComplete
+D:\js\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.dll
+D:\js\Distribucion-addon\Vistony.Distribucion.BO\obj\Debug\Vistony.Distribucion.BO.pdb
